@@ -18,8 +18,6 @@
 
 **[NotificationStreamTg](https://github.com/disgustiing/NotificationStreamTg)** присылает в Telegram сообщение, когда стример из списка выходит в эфир. Сервер на Node.js опрашивает Twitch Helix API, рядом расширение для Chrome, где правится список ников.
 
-Ещё есть бот, который следит за новыми треками исполнителей на SoundCloud, и конвертер тенге в рубли в трее Windows. Эти пока закрыты.
-
 ## Стек
 
 Java и Forge 1.7.10 для модов, Python для ботов, JavaScript и Node.js для серверной части и расширений.
