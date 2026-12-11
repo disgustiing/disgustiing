@@ -21,3 +21,7 @@
 ## Стек
 
 Java и Forge 1.7.10 для модов, Python для ботов, JavaScript и Node.js для серверной части и расширений.
+
+## Связь
+
+Telegram: [@xmasscream](https://t.me/xmasscream). Пишите, если нашли ошибку в моих модах или нужен совет по 1.7.10.
