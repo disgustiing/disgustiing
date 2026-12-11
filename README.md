@@ -24,4 +24,4 @@ Java и Forge 1.7.10 для модов, Python для ботов, JavaScript и 
 
 ## Связь
 
-Telegram: [@xmasscream](https://t.me/xmasscream). Пишите, если нашли ошибку в моих модах или нужен совет по 1.7.10.
+Telegram: [@xmasscream](https://t.me/xmasscream).
