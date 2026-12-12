@@ -1,5 +1,7 @@
 # disgustiing
 
+[English version](README.en.md)
+
 Моды для Minecraft 1.7.10 и небольшие инструменты под себя.
 
 ## Моды, Forge 1.7.10
